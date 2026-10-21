@@ -1,0 +1,2 @@
+Zettelstore und Zettelanalyse laufen lokal. Es werden keine Bibliotheken, Schriften oder Dienste aus dem Internet nachgeladen.
+**Prüfung:** Netzwerkverbindung trennen, Zettelanalyse starten, alle Funktionen (FA-01 bis FA-11) bedienen.
