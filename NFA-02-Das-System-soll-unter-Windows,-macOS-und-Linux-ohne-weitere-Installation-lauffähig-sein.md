@@ -10,8 +10,5 @@ Die Software soll auf anderen Rechnern installiert und in Betrieb genommen werde
 - Build und Start auf je einem Rechner mit Windows, macOS und Linux.
 - Die ausführbare Datei wird in ein anderes Verzeichnis als das Entwicklungsverzeichnis kopiert und von dort gestartet; alle Funktionen arbeiten.
 
-## Betrifft
-Alle funktionalen Anforderungen, insbesondere FA-11 (Start mit Parametern).
-
 ---
 ← Zurück zur [[Übersicht|Nichtfunktionale Anforderungen]]
