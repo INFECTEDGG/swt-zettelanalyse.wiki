@@ -1,13 +1,12 @@
-
 ## Beschreibung
-Zettelanalyse besteht aus einer ausführbaren Datei. Alle Dateien der Weboberfläche (HTML, CSS, JavaScript) sind darin eingebettet, sodass nichts weiter kopiert werden muss. Es werden keine betriebssystemspezifischen Funktionen verwendet (z. B. Laufwerksbuchstaben oder feste Pfade).
+Zettelanalyse wird als eine einzige ausführbare Datei ausgeliefert. Für den Betrieb werden außer dieser Datei nur der Zettelstore und ein Webbrowser benötigt. Weitere Programme, Laufzeitumgebungen oder Dateien sind nicht nötig. Die Datei funktioniert unabhängig davon, in welchem Verzeichnis sie liegt.
 
 ## Begründung
-Die Software soll auf anderen Rechnern installiert und in Betrieb genommen werden können, nicht nur auf dem Entwicklungsrechner.
+Die Software soll auf anderen Rechnern in Betrieb genommen werden können, nicht nur auf dem Entwicklungsrechner.
 
 ## Prüfung
-- Build und Start auf je einem Rechner mit Windows, macOS und Linux.
-- Die ausführbare Datei wird in ein anderes Verzeichnis als das Entwicklungsverzeichnis kopiert und von dort gestartet; alle Funktionen arbeiten.
+- Die fertig gebaute Datei wird auf je einen Rechner mit Windows, macOS und Linux kopiert, auf dem Go nicht installiert ist, und dort gestartet; alle Funktionen arbeiten.
+- Die Datei wird aus einem anderen Verzeichnis als dem Entwicklungsverzeichnis gestartet; alle Funktionen arbeiten.
 
 ---
 ← Zurück zur [[Übersicht|Nichtfunktionale Anforderungen]]
