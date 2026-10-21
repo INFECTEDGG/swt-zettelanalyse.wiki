@@ -1,15 +1,11 @@
-
-
 ## Beschreibung
-Alle Beschriftungen, Hinweise und Fehlermeldungen sind auf Deutsch. Diagramm, Zeitraumwahl, Tag-Auswertung und Zusammenfassung sind direkt auf der Startseite sichtbar.
+Diagramme, Zeitraumauswahl, Liste der Zettel eines Zeitraums, Auswertung der Schlagwörter (Tags) und Aktualisieren sind von der Startseite aus mit höchstens zwei Klicks erreichbar. Es gibt keine verschachtelten Menüs oder Unterseiten, die man erst suchen muss.
 
 ## Begründung
-Nutzer sollen ihre Auswertung ohne Einarbeitung verstehen und bedienen können.
+Nutzer sollen ihre Auswertung ohne Einarbeitung finden und bedienen können.
 
 ## Prüfung
 - Für jede funktionale Anforderung die Klicks von der Startseite aus zählen; es sind höchstens zwei.
-- Die Oberfläche enthält keine englischen Beschriftungen.
-
 
 ---
 ← Zurück zur [[Übersicht|Nichtfunktionale Anforderungen]]
