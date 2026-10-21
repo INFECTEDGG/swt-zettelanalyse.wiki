@@ -23,7 +23,7 @@ Das Exportieren von Analyseergebnissen, Tabellen oder Diagrammen in Dateiformate
 Eine automatische Reparatur beschädigter oder fehlerhafter Zetteldaten wird nicht unterstützt. Nicht auswertbare Zettel werden entsprechend den funktionalen Anforderungen behandelt.
 
 ### NA09 - Grenzfall sehr großer Datenmengen
-Die Verarbeitung von mehr als 10000 Zetteln ist nicht Bestandteil der zugesicherten Leistungsfähigkeit der Anwendung.
+Die Verarbeitung von mehr als 5000 Zetteln ist nicht Bestandteil der zugesicherten Leistungsfähigkeit der Anwendung.
 
 ### NA10 - Erweiterte Analysefunktionen
 Vorhersagen zukünftiger Schreibaktivitäten, automatische Zielvorgabe, Erinnerungen und Vergleiche zwischen mehreren Zetteln sind nicht Bestandteil der Anwendung.
