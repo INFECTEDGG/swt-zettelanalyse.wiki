@@ -1,7 +1,5 @@
-
-
 ## Beschreibung
-Gemessen wird die Zeit vom Aufruf der Startseite bis zur vollständigen Anzeige von Diagramm, Tag-Auswertung und Zusammenfassung. Zettelstore und Zettelanalyse laufen dabei auf demselben Rechner.
+Gemessen wird die Zeit vom Aufruf der Startseite bis zur vollständigen Anzeige der Diagramme. Zettelstore und Zettelanalyse laufen dabei auf demselben Rechner.
 
 ## Begründung
 Auch Nutzer mit großem Zettelkasten sollen ihre Auswertung ohne spürbare Wartezeit sehen.
@@ -9,8 +7,6 @@ Auch Nutzer mit großem Zettelkasten sollen ihre Auswertung ohne spürbare Warte
 ## Prüfung
 - Test-Zettelstore mit 5.000 generierten Zetteln anlegen.
 - Startseite aufrufen und die Ladezeit in den Entwicklerwerkzeugen des Browsers (Netzwerk-Tab) messen; sie liegt bei höchstens 3 Sekunden.
-
-
 
 ---
 ← Zurück zur [[Übersicht|Nichtfunktionale Anforderungen]]
