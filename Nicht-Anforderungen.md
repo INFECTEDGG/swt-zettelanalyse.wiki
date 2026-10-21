@@ -7,8 +7,8 @@ Die Anwendung bietet kein Rechtesystem, kein Login und keine Mehrbenutzer-Rollen
 ### NA03 - Keine automatische Hintergrund-Synchronisation:
 Änderungen im Zettelstore werden nicht automatisch im Hintergrund gepusht. Eine Aktualisierung der Daten erfolgt ausschließlich manuell durch den Benutzer.
 
-### NA04 - Keine eigene Datenbank im Backend:
-Das Go-Backend speichert keine Zetteldaten in einer eigenen relationalen Datenbank (z. B. SQLite, PostgreSQL). Alle Berechnungen erfolgen dynamisch im Hauptspeicher auf Basis der REST-API-Daten.
+### NA04 - Keine eigene Datenbank:
+Die Anwendung speichert die Zettel nicht dauerhaft in einer eigenen Datenbank. Alle Daten werden bei jedem Start oder Aktualisieren aus dem Zettelstore geladen und direkt im Arbeitsspeicher verarbeitet.
 
 ### NA05 - Keine Text- oder Inhaltsanalyse:
 Es werden ausschließlich explizit vergebene Metadaten-Tags ausgewertet. Es findet keine automatische Volltextanalyse oder Extraktion von Schlüsselwörtern aus dem Freitext der Zettel statt.
@@ -23,7 +23,7 @@ Das Exportieren von Analyseergebnissen, Tabellen oder Diagrammen in Dateiformate
 Eine automatische Reparatur beschädigter oder fehlerhafter Zetteldaten wird nicht unterstützt. Nicht auswertbare Zettel werden entsprechend den funktionalen Anforderungen behandelt.
 
 ### NA09 - Grenzfall sehr großer Datenmengen
-Die Verarbeitung von mehr als 5000 Zetteln ist nicht Bestandteil der zugesicherten Leistungsfähigkeit der Anwendung.
+Die Verarbeitung von mehr als 10000 Zetteln ist nicht Bestandteil der zugesicherten Leistungsfähigkeit der Anwendung.
 
 ### NA10 - Erweiterte Analysefunktionen
 Vorhersagen zukünftiger Schreibaktivitäten, automatische Zielvorgabe, Erinnerungen und Vergleiche zwischen mehreren Zetteln sind nicht Bestandteil der Anwendung.
