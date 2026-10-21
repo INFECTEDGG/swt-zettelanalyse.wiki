@@ -1,4 +1,3 @@
-**Anforderung:** Das System soll ausschließlich lesend auf den Zettelstore zugreifen.
 
 ## Beschreibung
 Zettelanalyse wertet die Zettel nur aus. Es werden keine Zettel angelegt, geändert oder gelöscht und keine Metadaten (z. B. Tags) gesetzt.
