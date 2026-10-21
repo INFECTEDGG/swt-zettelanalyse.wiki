@@ -10,8 +10,7 @@ Auch Nutzer mit großem Zettelkasten sollen ihre Auswertung ohne spürbare Warte
 - Test-Zettelstore mit 5.000 generierten Zetteln anlegen.
 - Startseite aufrufen und die Ladezeit in den Entwicklerwerkzeugen des Browsers (Netzwerk-Tab) messen; sie liegt bei höchstens 3 Sekunden.
 
-## Betrifft
-FA-01, FA-03, FA-07, FA-09
+
 
 ---
 ← Zurück zur [[Übersicht|Nichtfunktionale Anforderungen]]
