@@ -1,4 +1,4 @@
-**Anforderung:** Das System soll die Startseite bei bis zu 5.000 Zetteln innerhalb von 3 Sekunden vollständig anzeigen.
+
 
 ## Beschreibung
 Gemessen wird die Zeit vom Aufruf der Startseite bis zur vollständigen Anzeige von Diagramm, Tag-Auswertung und Zusammenfassung. Zettelstore und Zettelanalyse laufen dabei auf demselben Rechner.
