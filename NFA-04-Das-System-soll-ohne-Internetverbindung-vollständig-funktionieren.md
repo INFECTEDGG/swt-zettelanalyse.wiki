@@ -1,7 +1,5 @@
-
-
 ## Beschreibung
-Zettelstore und Zettelanalyse laufen lokal. Zettelanalyse lädt keine Bibliotheken, Schriften oder Dienste aus dem Internet nach (z. B. keine Diagramm-Bibliothek über ein CDN).
+Zettelstore und Zettelanalyse laufen lokal. Zettelanalyse lädt keine Bibliotheken, Schriften oder Dienste aus dem Internet nach.
 
 ## Begründung
 Der Zettelstore ist ein persönliches, lokales System. Die Auswertung soll auch ohne Netz (z. B. unterwegs) und ohne Abhängigkeit von fremden Diensten funktionieren.
