@@ -1,0 +1,1 @@
+**Prüfung:** Alle Funktionen in den drei Browsern durchklicken; Diagramm, Listen und Filter werden gleich dargestellt.
