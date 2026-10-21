@@ -1,4 +1,3 @@
-**Anforderung:** Das System soll unter Windows, macOS und Linux als einzelne ausführbare Datei ohne weitere Installation lauffähig sein.
 
 ## Beschreibung
 Zettelanalyse besteht aus einer ausführbaren Datei. Alle Dateien der Weboberfläche (HTML, CSS, JavaScript) sind darin eingebettet, sodass nichts weiter kopiert werden muss. Es werden keine betriebssystemspezifischen Funktionen verwendet (z. B. Laufwerksbuchstaben oder feste Pfade).
