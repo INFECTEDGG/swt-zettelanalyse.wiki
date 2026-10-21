@@ -1,4 +1,3 @@
-
 ## Beschreibung
 Zettelanalyse wertet die Zettel nur aus. Es werden keine Zettel angelegt, geändert oder gelöscht und keine Metadaten (z. B. Tags) gesetzt.
 
@@ -7,8 +6,7 @@ Der Projektauftrag legt „nur lesenden Zugriff“ fest. Die Wissenssammlung des
 
 ## Prüfung
 - Zettelanalyse sendet an den Zettelstore nur lesende Anfragen (HTTP GET).
-- Anzahl und Inhalt der Zetteldateien im Ordner `zettel` sind vor und nach einer Nutzung identisch.
+- Anzahl und Inhalt der Zetteldateien im Speicherverzeichnis des Zettelstores sind vor und nach einer Nutzung identisch.
 
 ---
-
 ← Zurück zur [[Übersicht|Nichtfunktionale Anforderungen]]
