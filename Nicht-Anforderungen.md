@@ -13,8 +13,8 @@ Das Go-Backend speichert keine Zetteldaten in einer eigenen relationalen Datenba
 ### NA05 - Keine Text- oder Inhaltsanalyse:
 Es werden ausschließlich explizit vergebene Metadaten-Tags ausgewertet. Es findet keine automatische Volltextanalyse oder Extraktion von Schlüsselwörtern aus dem Freitext der Zettel statt.
 
-### NA06 - Keine Optimierung für mobile Endgeräte / Native Apps:
-Die Benutzeroberfläche wird ausschließlich für gängige Desktop-Browser optimiert. Mobile Ansichten oder native Smartphone-Apps sind nicht Bestandteil der Anwendung.
+### NA06 - Mobile Apps:
+Die Entwicklung einer eigenständigen Anwendung für Android oder IOS ist nicht vorgesehen. Die Anwendung wird als Webanwendung umgesetzt.
 
 ### NA07 - Keine Export-Funktionalitäten:
 Das Exportieren von Analyseergebnissen, Tabellen oder Diagrammen in Dateiformate wie PDF, CSV oder PNG ist nicht vorgesehen.
