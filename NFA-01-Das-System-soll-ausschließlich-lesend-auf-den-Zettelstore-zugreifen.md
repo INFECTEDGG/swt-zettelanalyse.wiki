@@ -10,4 +10,6 @@ Der Projektauftrag legt „nur lesenden Zugriff“ fest. Die Wissenssammlung des
 - Zettelanalyse sendet an den Zettelstore nur lesende Anfragen (HTTP GET).
 - Anzahl und Inhalt der Zetteldateien im Ordner `zettel` sind vor und nach einer Nutzung identisch.
 
+---
+
 ← Zurück zur [[Übersicht|Nichtfunktionale Anforderungen]]
