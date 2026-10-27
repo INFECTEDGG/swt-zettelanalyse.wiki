@@ -17,7 +17,7 @@ Die Entwicklung einer eigenständigen Anwendung für Android oder IOS ist nicht 
 Das Exportieren von Analyseergebnissen, Tabellen oder Diagrammen in Dateiformate wie PDF, CSV oder PNG ist nicht vorgesehen.
 
 ### NA08 - Unvollständige oder beschädigte Zetteldaten
-Eine automatische Reparatur beschädigter oder fehlerhafter Zetteldaten wird nicht unterstützt. Nicht auswertbare Zettel werden entsprechend den funktionalen Anforderungen behandelt.
+Eine automatische Reparatur beschädigter oder fehlerhafter Zetteldaten wird nicht unterstützt. Zettel ohne gültiges Erstellungsdatum werden bei der Auswertung nicht berücksichtigt.
 
 ### NA09 - Grenzfall sehr großer Datenmengen
 Die Verarbeitung von mehr als 5000 Zetteln ist nicht Bestandteil der zugesicherten Leistungsfähigkeit der Anwendung.
