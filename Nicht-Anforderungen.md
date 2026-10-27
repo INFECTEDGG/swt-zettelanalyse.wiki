@@ -1,6 +1,3 @@
-### NA01 - Kein Schreibzugriff auf den Zettelstore:
-Es können über die Zettelanalyse keine Zettel erstellt, inhaltlich bearbeitet, umbenannt oder gelöscht werden.
-
 ### NA02 - Keine Benutzerverwaltung und Authentifizierung:
 Die Anwendung bietet kein Rechtesystem, kein Login und keine Mehrbenutzer-Rollen. Sie ist für den lokalen Einzelbenutzerbetrieb ausgelegt.
 
@@ -27,3 +24,6 @@ Die Verarbeitung von mehr als 5000 Zetteln ist nicht Bestandteil der zugesichert
 
 ### NA10 - Erweiterte Analysefunktionen
 Vorhersagen zukünftiger Schreibaktivitäten, automatische Zielvorgabe, Erinnerungen und Vergleiche zwischen mehreren Zetteln sind nicht Bestandteil der Anwendung.
+
+### NA11 - Auswertung nach Tagen und Wochen
+Das Semesterprojekt umfasst nur die Auswertung nach Monaten. Eine Auswertung nach Tagen und Wochen ist nicht Teil des Projekts und kann bei verbleibender Zeit ergänzt werden.
