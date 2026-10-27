@@ -5,7 +5,7 @@ Diese Seite listet die nichtfunktionalen Anforderungen an Zettelanalyse. Jede An
 - [[NFA-02 Das System soll unter Windows und macOS ohne weitere Installation lauffähig sein]]
 - [[NFA-03 Das System soll die Startseite bei bis zu 5000 Zetteln innerhalb von 3 Sekunden anzeigen]]
 - [[NFA-04 Das System soll ohne Internetverbindung vollständig funktionieren]]
-- [[NFA-05 Das System soll in Firefox 150, Chrome 148 und Safari 26.5 bedienbar sein]]
+- [[NFA-05 Das System soll in Firefox 150, Chrome 148 und Safari 27 bedienbar sein]]
 - [[NFA-06 Das System soll die Auswertungslogik ohne laufenden Zettelstore testbar machen]]
 - [[NFA-07 Das System soll jede Funktion mit höchstens zwei Klicks erreichbar machen]]
 
