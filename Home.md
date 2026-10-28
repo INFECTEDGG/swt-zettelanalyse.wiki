@@ -8,7 +8,7 @@ Willkommen in der Projektdokumentation der Zettelanalyse.
 - [Systemarchitektur](https://github.com/INFECTEDGG/swt-zettelanalyse/wiki/Systemarchitektur)
 - [Gesamtsystem](https://github.com/INFECTEDGG/swt-zettelanalyse/wiki/Gesamtsystem)
 - [Sequenzarchitektur](https://github.com/INFECTEDGG/swt-zettelanalyse/wiki/Sequenzarchitektur)
-
+- [[Packetarchitektur]]
 ## Anforderungen
 
 - [Nichtfunktionale Anforderungen](https://github.com/INFECTEDGG/swt-zettelanalyse/wiki/Nichtfunktionale-Anforderungen)
