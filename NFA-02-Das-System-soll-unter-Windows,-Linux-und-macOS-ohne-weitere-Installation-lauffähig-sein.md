@@ -1,5 +1,5 @@
 ## Beschreibung
-Zettelanalyse wird als eine einzige ausführbare Datei ausgeliefert. Für den Betrieb werden außer dieser Datei nur der Zettelstore und ein Webbrowser benötigt. Weitere Programme, Laufzeitumgebungen oder Dateien sind nicht nötig. Die Datei funktioniert unabhängig davon, in welchem Verzeichnis sie liegt.
+Zettelanalyse wird als eine einzige ausführbare Datei ausgeliefert. Für den Betrieb wird außer dieser Datei nur der Zettelstore benötigt. Weitere Programme, Laufzeitumgebungen oder Dateien sind nicht nötig. Die Datei funktioniert unabhängig davon, in welchem Verzeichnis sie liegt.
 
 Unterstützt werden genau folgende Betriebssysteme: Windows 10, Windows 11, Ubunutu 24.04 LTS und macOS 27. Andere Versionen und Betriebssysteme werden nicht getestet; die Lauffähigkeit darauf wird nicht zugesichert.
 
