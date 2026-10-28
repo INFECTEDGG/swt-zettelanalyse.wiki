@@ -407,9 +407,9 @@ Die Implementierung muss verhindern, dass diese Wartezeiten die Bedienbarkeit de
 
 Die konkrete Umsetzung dieser Entscheidung wird auf separaten Wiki-Seiten dokumentiert:
 
-- [[Gesamtarchitektur]]
-- [[Systemarchitektur]]
-- [[Sequenzarchitektur]]
+- [Gesamtsystem](https://github.com/INFECTEDGG/swt-zettelanalyse/wiki/Gesamtsystem)
+- [Systemarchitektur](https://github.com/INFECTEDGG/swt-zettelanalyse/wiki/Systemarchitektur)
+- [Sequenzarchitektur](https://github.com/INFECTEDGG/swt-zettelanalyse/wiki/Sequenzarchitektur)
 - [[Packetarchitektur]]
 
 Diese Dokumente enthalten die UML-Diagramme, die Projektstruktur und die Zuordnung der Architekturkomponenten zu den Anforderungen.
