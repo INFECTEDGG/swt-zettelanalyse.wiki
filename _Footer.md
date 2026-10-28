@@ -1,0 +1,1 @@
+[Architecture Decision Record](https://github.com/INFECTEDGG/swt-zettelanalyse/wiki/Architecture-Decision-Record)
