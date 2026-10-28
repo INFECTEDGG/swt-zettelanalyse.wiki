@@ -409,6 +409,7 @@ Die konkrete Umsetzung dieser Entscheidung wird auf separaten Wiki-Seiten dokume
 
 - [[Gesamtarchitektur]]
 - [[Systemarchitektur]]
+- [[Sequenzarchitektur]]
 
 Diese Dokumente enthalten die UML-Diagramme, die Projektstruktur und die Zuordnung der Architekturkomponenten zu den Anforderungen.
 
