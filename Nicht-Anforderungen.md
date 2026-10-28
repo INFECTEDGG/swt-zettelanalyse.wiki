@@ -1,9 +1,6 @@
 ### NA02 - Keine Benutzerverwaltung und Authentifizierung:
 Die Anwendung bietet kein Rechtesystem, kein Login und keine Mehrbenutzer-Rollen. Sie ist für den lokalen Einzelbenutzerbetrieb ausgelegt.
 
-### NA03 - Keine automatische Hintergrund-Synchronisation:
-Änderungen im Zettelstore werden nicht automatisch im Hintergrund gepusht. Eine Aktualisierung der Daten erfolgt ausschließlich manuell durch den Benutzer.
-
 ### NA04 - Keine eigene Datenbank:
 Die Anwendung speichert die Zettel nicht dauerhaft in einer eigenen Datenbank. Alle Daten werden bei jedem Start oder Aktualisieren aus dem Zettelstore geladen und direkt im Arbeitsspeicher verarbeitet.
 
