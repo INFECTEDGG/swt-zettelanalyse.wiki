@@ -7,7 +7,7 @@ Auch Nutzer mit großem Zettelkasten sollen ihre Auswertung ohne spürbare Warte
 
 ## Prüfung
 - Test-Zettelstore mit 5.000 generierten Zetteln anlegen.
-- Startseite in der oben beschriebenen Umgebung aufrufen und die Ladezeit in den Entwicklerwerkzeugen des Browsers (Netzwerk-Tab) messen; sie liegt bei höchstens 3 Sekunden.
+- Startseite in der oben beschriebenen Umgebung aufrufen und die Ladezeit in einer Log Datei vermerken; sie liegt bei höchstens 3 Sekunden.
 
 ---
 ← Zurück zur [[Übersicht|Nichtfunktionale Anforderungen]]
